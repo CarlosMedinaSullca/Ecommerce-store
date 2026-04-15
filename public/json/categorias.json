@@ -1,0 +1,38 @@
+[
+  {
+    "_id": { "$oid": "67f9a1234567890abc000001" },
+    "nombre": "aceites-esenciales",
+    "codigo": "CAT_ACE_001",
+    "imagen": "/images/aceites-esenciales.webp",
+    "descripcion": "Aceites puros extraídos de plantas para aromaterapia y cuidado personal.",
+    "activo": true,
+    "orden": 1
+  },
+  {
+    "_id": { "$oid": "67f9a1234567890abc000002" },
+    "nombre": "aceites-vegetales",
+    "codigo": "CAT_ACEV_002",
+    "imagen": "/images/aceites-vegetales.webp",
+    "descripcion": "Aceites base naturales ideales para masajes y formulaciones cosméticas.",
+    "activo": true,
+    "orden": 2
+  },
+  {
+    "_id": { "$oid": "67f9a1234567890abc000003" },
+    "nombre": "difusores",
+    "codigo": "CAT_DIF_003",
+    "imagen": "/images/difusores.webp",
+    "descripcion": "Equipos para dispersar aceites esenciales en el ambiente.",
+    "activo": true,
+    "orden": 3
+  },
+  {
+    "_id": { "$oid": "67f9a1234567890abc000004" },
+    "nombre": "hidrolatos",
+    "codigo": "CAT_HID_004",
+    "imagen": "/images/hidrolatos.webp",
+    "descripcion": "Agua floral obtenida como subproducto de la destilación de aceites esenciales.",
+    "activo": true,
+    "orden": 4
+  }
+]
