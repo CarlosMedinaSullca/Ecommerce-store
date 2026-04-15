@@ -5,7 +5,7 @@ This is an ecommerce-store of a natural products company. In the home page it in
 
 You can take a look of this sofware functionality in the link below.
 
-[Software Demo Video](https://youtu.be/euSI0-iOOZw)
+[Software Demo Video](https://youtu.be/THrLU-Nya3s)
 
 # Development Environment
 
