@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-<%- include('../partials/head') %>
-<body>
-    <%- include('../partials/header') %>
-    <main>
-        <%- body %>
-    </main>
-    <%- include('../partials/footer') %>  
-</body>
+  <%- include('../partials/head') %>
+  <body>
+      <%- include('../partials/header') %>
+      <main id="main-content">
+          <a 
+          class="whatsapp" 
+          href="https://api.whatsapp.com/send/?phone=%2B59173422187&text&type=phone_number&app_absent=0"
+          id="wa-bound-btn"><iconify-icon icon="ri:whatsapp-fill"   width="28" height="28"></iconify-icon></a>      
+
+          <%- body %>
+      </main>
+      <%- include('../partials/footer') %>  
+  </body>
 </html>

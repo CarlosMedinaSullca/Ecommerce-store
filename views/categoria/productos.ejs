@@ -1,12 +1,17 @@
 <!-- A content heading -->
 <% if (title) { %>
-    <h1><%= title%></h1>
-    <%} else {
-        res.redirect('/')
-    }%>
+    <h1 class="categorias-title"><%= title %></h1>
+<% } %>
 
 <!-- A message -->
 <%# messages()  %>
 
 <!-- Inventory items displayed -->
-<%- grid  %>
+
+<% if (grid) { %>
+    <%- grid %>
+<% } else { %>
+    <div>Hello</div>
+<% } %>
+ 
+<script src="../../js/products.js" type="module" ></script>

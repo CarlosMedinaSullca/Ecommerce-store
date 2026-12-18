@@ -11,10 +11,15 @@ const env = require('dotenv').config()
 const app = express()
 const expressLayouts = require('express-ejs-layouts')
 const static = require('./routes/static')
-const mongodb = require('./database/index');
-const baseController = require('./controllers/baseController');
-const catRoute = require("./routes/categoryRoute");
-const productDetailsRoute = require("./routes/productRoute");
+const mongodb = require('./database/index')
+const baseController = require('./controllers/baseController')
+const catRoute = require("./routes/categoryRoute")
+const productDetailsRoute = require("./routes/productRoute")
+const cartRoute = require("./routes/cartRoute")
+const cookieParser = require("cookie-parser")
+const session = require("express-session")
+const MongoStore = require("connect-mongo")
+
 
 
 /* ***********************
@@ -24,6 +29,22 @@ app.set('view engine', 'ejs')
 app.use(expressLayouts)
 app.set('layout', './layouts/layout')
 
+/* ***********************
+ * Middleware
+ * ************************/
+app.use(session({
+    store: MongoStore.create({
+        mongoUrl: process.env.MONGODB_URI,
+        collectionName: 'sessions',  // Optional; 'sessions' is the default
+        ttl: 60 * 60 * 24 * 14,  // optional: 14 days in seconds
+        autoRemove: 'native', // optional: uses MongoDB TTL index
+    }),
+    secret: process.env.SESSION_SECRET,
+    resave: true,
+    saveUninitialized: true,
+    name: 'sessionId',
+}))
+app.use(cookieParser())
 
 
 
@@ -45,12 +66,18 @@ app.use("/", catRoute);
 
 app.use("/", productDetailsRoute);
 
+// Cart route
+
+app.use("/", cartRoute);
+
 /* ***********************
  * Local Server Information
  * Values from .env (environment) file
  *************************/
 const port = process.env.PORT
 const host = process.env.HOST
+
+
 
 mongodb.initDb((err) =>{
     if(err) {

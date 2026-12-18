@@ -1,0 +1,59 @@
+<div class="hero">
+    <picture>
+        <source
+        srcset="/images/heroimageL.webp"
+        media=" (min-width: 1500px) "
+        />
+       <source
+         srcset="/images/heroimageM.webp"
+         media=" (min-width: 640px) "
+       />
+       <img
+         src="/images/heroimageS.webp"
+         alt="A field of aromatic plants"
+         width="1500"
+         height="500"
+         loading="eager"
+       />
+    </picture>
+    <div class="first">
+      <h2>Descubre el poder de lo natural</h2>
+      <p>Por un mundo conectado con la naturaleza y vidaenriquecidas       por ella</p>
+    </div>
+    <a href="#" class="heroCTA">Conócenos</a>  
+</div>
+<div class="kit promo">
+  <h2 class="title">Kit indtroductorio de aromaterapia</h2>
+  <div class="promo-component">
+    <div class= "kit-container box-border">
+      <img src="/images/kit-small.webp" alt="Kit-introductorio">
+      <p>270 Bs</p>
+    </div>
+    <div class="kit-description">
+      <p>Difusor de aromas, 500 mL</p>
+      <p>Aceite esencial de lavanda, 10 mL</p>
+      <p>Aceite de almendras, 100 mL</p>
+      <a href="#">Ordenar ahora</a>
+    </div>          
+  </div>
+</div>
+<div class="carousel-component">
+  <h2>Nuestros productos mas vendidos</h2>
+  <div class="carousel-wrapper">
+    <button class="nav-btn prev-btn" id="prevBtn">
+        <iconify-icon   class="arrow-icon" icon="zondicons:cheveron-left" ></iconify-icon> 
+    </button>
+    <div class="carousel-snap" id="carouselSnap">
+      <!-- <div class="snap-item">Card 1</div>
+      <div class="snap-item">Card 2</div>
+      <div class="snap-item">Card 3</div>
+      <div class="snap-item">Card 4</div>
+      <div class="snap-item">Card 5</div> -->
+      <%- carousel%>
+    </div>
+    <button class="nav-btn next-btn" id="nextBtn">
+        <iconify-icon   class="arrow-icon" icon="zondicons:cheveron-right"></iconify-icon>
+    </button>
+  </div>
+</div>
+<%- categories%>

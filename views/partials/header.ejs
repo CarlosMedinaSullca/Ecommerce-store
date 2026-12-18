@@ -5,16 +5,34 @@
             <p>TERRAEssencias</p>
         </a>
     </span>
+    
     <button id="hamMenu"></button>
     <nav class="navigation">
         <ul>
-            <li><a href="#" title="Home">Inicio</a></li>
-            <li><a href="#" title="Home">Productos</a></li>
-            <li><a href="#" title="Home">Aprende mas</a></li>
-            <li><a href="#" title="Home">Nosotros</a></li>
-            <li><a href="#" title="Home">Contáctanos</a></li>
+            <li><a href="/" title="Inicio">Inicio</a></li>
+            <li>
+                <button id="catMenu">Productos</button>
+                <nav class="prodnav">
+                    <%- navlist%> 
+                </nav>                           
+            </li>
+            <li><a href="#" title="Aprende mas">Aprende mas</a></li>
+            <li><a href="#" title="Nosotros">Nosotros</a></li>
+            <li><a href="#" title="Contáctanos">Contáctanos</a></li>
         </ul>
     </nav>
+    <div class="cart">
+        <a href="/cart" title="Carrito de compras">    
+            <!-- <img src="/images/cart.webp" alt="Carrito de compras"> -->
+            <iconify-icon class="cart-card header-cart"  icon="at-icons:shopping-cart" ></iconify-icon>
+        </a>
+        <p class="items-in-cart"></p>
+    </div>
+    <div class="inputContener">
+         <input type="text" name="searchbar" id="searchbar" placeholder="Buscar en este sitio web"> 
+         <iconify-icon class="maglass" icon="cil:magnifying-glass" width="24" height="24"></iconify-icon>
+         <!-- <a class="goSearch" href="../../product_listing/index.html"><i class="ri-search-line"></i></a> -->
+    </div>
     <!-- <div id = "tools">
         <a href="#" title="empty yet">Add something here</a>
     </div> -->
