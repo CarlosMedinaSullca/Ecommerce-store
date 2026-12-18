@@ -16,9 +16,9 @@ const baseController = require('./controllers/baseController')
 const catRoute = require("./routes/categoryRoute")
 const productDetailsRoute = require("./routes/productRoute")
 const cartRoute = require("./routes/cartRoute")
-const cookieParser = require("cookie-parser")
-const session = require("express-session")
-const MongoStore = require("connect-mongo")
+// const cookieParser = require("cookie-parser")
+// const session = require("express-session")
+// const MongoStore = require("connect-mongo")
 
 
 
@@ -32,19 +32,19 @@ app.set('layout', './layouts/layout')
 /* ***********************
  * Middleware
  * ************************/
-app.use(session({
-    store: MongoStore.create({
-        mongoUrl: process.env.MONGODB_URI,
-        collectionName: 'sessions',  // Optional; 'sessions' is the default
-        ttl: 60 * 60 * 24 * 14,  // optional: 14 days in seconds
-        autoRemove: 'native', // optional: uses MongoDB TTL index
-    }),
-    secret: process.env.SESSION_SECRET,
-    resave: true,
-    saveUninitialized: true,
-    name: 'sessionId',
-}))
-app.use(cookieParser())
+// app.use(session({
+//     store: MongoStore.create({
+//         mongoUrl: process.env.MONGODB_URI,
+//         collectionName: 'sessions',  // Optional; 'sessions' is the default
+//         ttl: 60 * 60 * 24 * 14,  // optional: 14 days in seconds
+//         autoRemove: 'native', // optional: uses MongoDB TTL index
+//     }),
+//     secret: process.env.SESSION_SECRET,
+//     resave: true,
+//     saveUninitialized: true,
+//     name: 'sessionId',
+// }))
+// app.use(cookieParser())
 
 
 
